@@ -52,6 +52,8 @@
 @media(min-width:1200px){.framer-VMXSM .framer-1a07aag{--sube:clamp(0px,301px + 37.5vw - 100vh,2.5vw)}.framer-VMXSM .framer-i3lpev{top:14px}
 .framer-VMXSM .framer-iqv2v6 img{object-position:center calc(-1*var(--sube))!important}
 .framer-VMXSM .framer-1qiizpk-container .framer-aupszr{top:calc(10vh + 9.15vw - 156px - .4*var(--sube))}}
+/* portada en el teléfono: la foto se recorta a lo ancho y la cara vive en el 70% del archivo (alto fijo 858px -> 1094px de ancho escalado). El encuadre se corre para dejarla al 56% de la pantalla, sin pasar del borde de la foto */
+@media(max-width:809.98px){.framer-VMXSM .framer-iqv2v6 img{object-position:clamp(calc(100vw - 1094px),calc(.56*100vw - 766px),0px) 0!important}}
 @media(min-width:1200px) and (max-width:1700px) and (min-aspect-ratio:17/10){.framer-VMXSM .framer-1qiizpk-container .framer-aupszr{scale:.75;top:calc(12.9vw - 137px - .5*var(--sube))}}
 @media(min-width:1200px) and (min-aspect-ratio:39/20){.framer-VMXSM .framer-i3lpev{scale:.74;transform-origin:50% 100%}.framer-VMXSM .framer-1qiizpk-container .framer-aupszr{scale:.65;top:calc(13.16vw - 120px)}}
 /* emblema en la barra y en el pie */
